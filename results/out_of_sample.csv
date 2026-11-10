@@ -1,0 +1,4 @@
+spec,coef_pct_per_bn,se,p,n,r2,one_sided_p,changed,studentised_shuffle_p,from,to
+First 5 minutes,0.139,0.1226,0.2569,85,0.0547,0.1284,39,0.2046,2008-01-31,2014-12-31
+EUR/NOK at 10:00 the day before,0.0293,0.0275,0.2878,85,0.0113,0.1439,39,0.2278,2008-01-31,2014-12-31
+EUR/SEK at the release on the day,0.0349,0.0276,0.2065,85,0.032,0.1032,39,0.1879,2008-01-31,2014-12-31

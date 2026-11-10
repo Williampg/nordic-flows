@@ -1,0 +1,4 @@
+test,coef,se,p,n
+EUR/NOK at 10:00 the day before,0.0084,0.0173,0.6271,145
+EUR/SEK at 10:00 on the day,0.0028,0.0152,0.8539,145
+EUR/NOK less EUR/SEK at 10:00 on the day,0.1852,0.0293,0.0,145

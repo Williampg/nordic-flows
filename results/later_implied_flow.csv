@@ -1,0 +1,4 @@
+assumption,months,rho,flow_eur_bn_per_nok_bn,slope_pct_per_nok_bn,pct_per_eur_bn,eurnok
+One month only,1.0,0.9378,2.0374,0.188,0.0923,10.3073
+Median months to the next change,1.0,0.9378,2.0374,0.188,0.0923,10.3073
+AR(1) in the amount,16.0731,0.9378,32.7473,0.188,0.0057,10.3073

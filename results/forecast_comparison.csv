@@ -1,0 +1,5 @@
+sample,n,naive_mae,model_mae,gain,t_stat
+All months,142,159.15,191.34,-32.19,-4.58
+January and February,23,245.65,291.28,-45.62,-2.23
+Other months,119,142.44,172.03,-29.59,-3.99
+Since 2023,46,152.17,160.91,-8.74,-0.87

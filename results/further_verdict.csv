@@ -1,0 +1,10 @@
+rule,value,passed
+Two kinds of inference,"HC3 p=0.0000, shuffle p=0.0000, studentised shuffle p=0.0000, sign-flip p=0.0001",True
+"Multiple testing: First 5 minutes, all releases","p=0.0000, Holm p=0.0000",True
+Multiple testing: Sign-flip test,"p=0.0001, Holm p=0.0001",True
+Multiple testing: Without the five most influential,"p=0.0000, Holm p=0.0000",True
+Multiple testing: Stands out from the other 5-minute windows,"p=0.0333, Holm p=0.0333",True
+Multiple testing: Rank correlation,"p=0.0000, Holm p=0.0000",True
+No single year,"smallest 0.173, largest p=0.000",True
+No single event,without 2022-08-31: 0.204,True
+Clean placebo,"EUR/NOK at 10:00 the day before: 0.008 (p=0.63, n=145); EUR/SEK at 10:00 on the day: 0.003 (p=0.85, n=145)",True

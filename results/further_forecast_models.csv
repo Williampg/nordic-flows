@@ -1,0 +1,11 @@
+model,sample,n,no_change_mse,model_mse,no_change_mae,model_mae,mae_t_hac,mae_p_hac,cw_t,cw_p
+Existing: Brent and seasonality,All months,142,135704.225,146175.502,159.155,191.343,-4.33,0.0,-0.321,0.626
+Existing: Brent and seasonality,Since 2023,46,73260.87,67151.077,152.174,160.911,-0.971,0.331,1.692,0.049
+A: adds gas,All months,142,135704.225,146544.42,159.155,199.235,-4.119,0.0,0.409,0.342
+A: adds gas,Since 2023,46,73260.87,72498.638,152.174,172.878,-1.997,0.046,1.593,0.059
+B: prices scaled by days left,All months,142,135704.225,146857.842,159.155,199.602,-5.18,0.0,-0.546,0.707
+B: prices scaled by days left,Since 2023,46,73260.87,68739.151,152.174,164.225,-1.285,0.199,1.616,0.057
+"Two-step, with gas",All months,142,135704.225,143141.64,159.155,181.864,-3.396,0.001,0.9,0.185
+"Two-step, with gas",Since 2023,46,73260.87,75785.527,152.174,177.269,-2.253,0.024,1.287,0.102
+"Two-step, scaled by days left",All months,142,135704.225,140141.875,159.155,185.799,-3.412,0.001,1.111,0.134
+"Two-step, scaled by days left",Since 2023,46,73260.87,74486.903,152.174,180.409,-2.042,0.041,1.51,0.069

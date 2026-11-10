@@ -1,0 +1,9 @@
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+report/*.pdf
+report/*.log
+results/ibkr_events.csv
+results/ibkr_early_events.csv

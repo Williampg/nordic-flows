@@ -1,0 +1,6 @@
+claim,sample,estimate,low90,high90,low95,high95,bound,verdict
+"Follow-through, minute 5 to 60",All releases,0.0584,-0.0211,0.1378,-0.0363,0.153,0.135,Inconclusive
+"Follow-through, minute 5 to 60",No 2022,-0.0314,-0.1459,0.0831,-0.1679,0.1051,0.135,Inconclusive
+"Follow-through, minute 5 to 60",Since 2023,-0.1785,-0.3351,-0.022,-0.365,0.008,0.135,Inconclusive
+"December EUR/SEK, Days 1-6",2015-2025,-0.071,-0.419,0.277,-0.4988,0.3568,0.5,"No effect, within the bound"
+"December EUR/SEK, Days 7-14",2015-2025,-0.246,-0.6611,0.1691,-0.7562,0.2642,0.5,Inconclusive

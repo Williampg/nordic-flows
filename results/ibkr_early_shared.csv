@@ -1,0 +1,2 @@
+releases_both,correlation,ibkr_coef,ibkr_se,ibkr_one_sided_p,dukascopy_coef,dukascopy_se,dukascopy_one_sided_p
+70,0.9944,0.1828,0.2061,0.1876,0.1799,0.1942,0.177

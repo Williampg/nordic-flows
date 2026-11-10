@@ -1,0 +1,5 @@
+pair,events,coef,se,p,placebo_events,placebo_coef,placebo_se,dukascopy_same_events,correlation_with_dukascopy,ibkr_median_spread_bp,dukascopy_median_spread_bp
+EURNOK,145,0.1892,0.0283,0.0,145,0.0033,0.0178,0.188,0.9897,1.5324,2.72
+USDNOK,145,0.1795,0.0345,0.0,145,0.0072,0.0231,0.188,0.9348,1.5324,2.72
+EURSEK,145,0.0054,0.015,0.7207,145,-0.0122,0.0176,0.188,0.2168,1.5324,2.72
+USDSEK,145,-0.0,0.0241,0.9985,145,0.0037,0.0148,0.188,0.2118,1.5324,2.72

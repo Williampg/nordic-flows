@@ -67,3 +67,29 @@ All tests above use releases from 2015. The dataset goes back further, and no ti
 
 ## Added 4 November 2026: IBKR download finished
 The second-source check above now covers all 145 releases. A partial result on the 35 latest had been seen during the download. Added after seeing that: the same clock time on the trading day before as a placebo, on all four pairs.
+
+## Added 4 November 2026, before running any of it
+
+These follow a literature check and were written before their results were seen. They are later additions, so they are labelled exploratory and cannot be called robust.
+
+1. **How much flow does a change imply?** A change in the daily amount is only worth pricing for as long as it is expected to last. From the monthly amounts since 2015 I estimate how long a change persists, and restate the first-5-minute slope per EUR 1bn of expected total flow, using an AR(1) in the amount and, as a check, the median number of months until the next change.
+2. **When is the response larger?** Pinzon-Puerto and Villamizar-Villegas (2025) find announcement effects of FX intervention are stronger when volatility is high and when policy leans with the wind. On the first-5-minute slope, each one-sided at 5%: (a) the slope is larger after above-median EUR/NOK volatility over the prior 20 trading days; (b) the slope is larger when the change goes the same way as EUR/NOK's move over the prior 20 trading days.
+3. **January and February.** The amount changes most in these months and the budget is public by then, so more of the change may already be priced. Prediction: the slope is smaller in January and February than in other months, one-sided at 5%.
+
+## Added 6 November 2026, after rereading the first draft
+
+Exploratory by the rules above, since every result it touches had been seen.
+
+- **Power of the earlier-years test.** `src/analysis/review_checks.py` computes the chance that the one-sided 5% test on 2008-2014 would have passed, with the standard error it actually had, if the true slope were the main first-5-minute estimate, and the smallest slope it could detect with 80% power. This changes no verdict. It says how much the failure should count.
+- **What the plan's timestamps show.** The first version of this file was committed on 4 November 2026 (37b9971), after the 3 November tests had run, and the 4 November additions were not in that commit. So the order of plan and results cannot be checked by a reader. Only tests on data that did not exist when they were written can be, such as new releases and the December forecasts in `reference/forecast_log.csv`.
+
+## Added 6 November 2026, before downloading any of its data: IBKR for the earlier years
+
+The 2008-2014 test failed on Dukascopy one-minute candles (slope 0.14, one-sided p 0.13), and that result is known, so this addition is exploratory and cannot be called robust. It asks whether the failure depends on the quote source. A probe of four dates showed only that IBKR serves one-minute EUR/NOK bars from about October 2009 and none for December 2008. No price for any release day had been looked at when this was written.
+
+- **Data.** IBKR one-minute MIDPOINT bars for EUR/NOK, USD/NOK, EUR/SEK and USD/SEK on every release day from January 2008 to December 2014 that IBKR serves, and on the trading day before, saved in `data/raw/ibkr_early/`. Release times as in the main test: 10:00 Oslo unless a press page says otherwise.
+- **Test.** The same regression as the planned test, the first-5-minute move on the change in NOK bn with HC3 errors, one-sided at 5%, confirmed by the studentised shuffle with the project's seed.
+- **Predictions.** (a) A positive slope in EUR/NOK and in USD/NOK. (b) No slope of similar size in EUR/SEK or USD/SEK at the release, or in any pair at the same clock time the day before. (c) On releases both sources cover, the IBKR and Dukascopy moves are highly correlated and give similar slopes. If (c) holds, the source does not explain the failure. If it fails, the earlier-years test is less informative than reported.
+- Whatever it shows is reported in the paper, and the planned test on Dukascopy remains the verdict.
+
+**Result, recorded after running it on 6 November 2026.** IBKR served EUR/NOK bars for 70 of the 85 releases (from March 2009) and USD/NOK for 81. (a) Not supported at 5%: EUR/NOK 0.183 (one-sided p 0.19), USD/NOK 0.139 (p 0.13). (b) Holds: the krona pairs and every day-before placebo are at most about 0.04. (c) Holds: correlation 0.994 with Dukascopy on 70 shared releases, with slopes of 0.183 and 0.180. So the quote source does not explain the failure.

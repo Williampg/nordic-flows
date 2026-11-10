@@ -1,0 +1,3 @@
+logged_at_utc,release_expected,for_month,model,forecast_fx_purchase_nok_m,note,actual
+2026-11-02,2026-11-30,2026-12,same_as_last_month,300,Baseline only. December amounts changed in 27% of years since 2015 and in none of 2023-2025. Release date inferred from the last-bank-day pattern.,
+2026-11-02,,2026-12,walk_forward_regression,330,"Automatic. Uses level, seasonality and Brent only, not budget documents.",

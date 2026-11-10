@@ -1,0 +1,6 @@
+spec,coef_pct_per_bn,se,p,n,r2
+30 minutes before,0.0347,0.0266,0.1912,145,0.0133
+First 5 minutes after,0.188,0.029,0.0,145,0.2971
+First 30 minutes after,0.2717,0.0487,0.0,145,0.2727
+First 60 minutes after,0.2463,0.0416,0.0,145,0.1896
+From 5 to 60 minutes after,0.0584,0.0483,0.2271,145,0.0214

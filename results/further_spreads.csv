@@ -1,0 +1,7 @@
+window,median_spread_bp
+30 to 5 minutes before,2.311
+Last 5 minutes before,2.522
+First minute after,3.576
+First 5 minutes after,2.724
+5 to 30 minutes after,2.365
+30 to 60 minutes after,2.328

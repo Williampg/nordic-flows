@@ -1,0 +1,7 @@
+spec,coef_pct_per_bn,se,p,n,r2
+"Surprise, all",0.5143,0.1573,0.0011,142,0.1449
+"Predictable part, all",0.7437,0.9161,0.4169,142,0.1449
+"Surprise, no 2022",0.3986,0.304,0.1898,130,0.0388
+"Predictable part, no 2022",0.2495,0.9557,0.7941,130,0.0388
+"Surprise, since 2023",0.184,0.2742,0.5023,46,0.0831
+"Predictable part, since 2023",-1.7384,1.3779,0.2071,46,0.0831
