@@ -1,6 +1,6 @@
 # Known Flows in Nordic FX: What Moves EUR/NOK When Norges Bank Changes Its Amount?
 
-William Pham Grevskott, November 2026. The paper is [`paper.pdf`](paper.pdf); its LaTeX source is in `report/`.
+By William Pham Grevskott, November 2026. The paper is [`paper.pdf`](paper.pdf); its LaTeX source is in `report/`.
 
 Norges Bank announces each month the amount of foreign currency it will buy or sell every day for the Norwegian government, so the flow is public before it takes place. This project tests whether EUR/NOK responds when that amount changes, how quickly, whether the amount can be forecast from public data, and whether a second known flow, the Swedish pension payout in December, leaves a mark on EUR/SEK.
 
